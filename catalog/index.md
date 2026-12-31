@@ -29,6 +29,8 @@
 
 | IDEA-026 | [Cali-Bot V1 / Cali-Quad Echo voice interface](IDEA-026-cali-bot-v1-voice-interface.md) | voice HMI, offline speech, robotic embodiment | Cali-Bot V1, Portable Cali Core, NOMAD | INVESTIGATE |
 
+| IDEA-027 | [Repurposed laptop motherboard compute modules](IDEA-027-repurposed-laptop-compute-modules.md) | e-waste, x86 compute, modular mounting, embedded Linux | lab, edge compute, mobile compute | RAW |
+
 Individual cards can be added as investigation progresses. This index is deliberately cross-project: the same technology may solve problems in several systems.
 
 ## Provenance / Decision Log
