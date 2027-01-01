@@ -31,6 +31,8 @@
 
 | IDEA-027 | [Repurposed laptop motherboard compute modules](IDEA-027-repurposed-laptop-compute-modules.md) | e-waste, x86 compute, modular mounting, embedded Linux | lab, edge compute, mobile compute | RAW |
 
+| IDEA-028 | [Articulated drone ground-test stand](IDEA-028-articulated-drone-test-stand.md) | test equipment, articulated fixtures, additive manufacturing, instrumentation | UAV family, flight-controller development, lab | RAW |
+
 Individual cards can be added as investigation progresses. This index is deliberately cross-project: the same technology may solve problems in several systems.
 
 ## Provenance / Decision Log
@@ -80,6 +82,12 @@ Project Quiver was authored late on 2026-09-22 CDT and committed on 2026-09-23 U
 |---|---|---|
 | [IDEA-026 — Cali-Bot V1 voice integration](IDEA-026-cali-bot-v1-voice-interface.md): investigate repurposing the existing spherical Echo on the previously acquired quadruped as a local Cali voice terminal, without splitting Cali-Quad into a new project. | Owner-supplied photos and design-intent discussion, 2026-10-13 CDT; [EchoMuse discovery reel](https://www.instagram.com/reel/DeU_t32DJOx/). Image binaries remain in the conversation, not in Git. | **INVESTIGATE** — identify sphere generation and quadruped controller; verify supported firmware and local speech path before motion integration. |
 
+
+### 2027-01-01
+
+| Idea / decision | Source evidence | Status / next verification |
+|---|---|---|
+| [IDEA-028 — Articulated drone ground-test stand](IDEA-028-articulated-drone-test-stand.md): retain the articulated lattice fixture and modular ground-test concept. [Reference card commit](https://github.com/dronemaker-alt/aesir-idea-catalog/commit/ab9198aa20073f8ccbe40b25fce9431d4ccbe362). | [Discovery reel](https://www.instagram.com/share/GW36_2EkC); owner-provided screenshot showing 82 N. | **RAW** — verify fixture purpose, available design files and what 82 N represents before design or testing. |
 
 ## Verified Operational Milestones
 
